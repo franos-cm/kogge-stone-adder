@@ -1,0 +1,8 @@
+# OpenAccess binary databases
+*.oa binary
+*.dm binary
+
+# Text-based configuration and metadata
+cds.lib text
+lib.defs text
+*.tag text

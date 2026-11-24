@@ -1,0 +1,2 @@
+SOFTINCLUDE $HOME/cds.lib
+DEFINE Group37 ./Group37

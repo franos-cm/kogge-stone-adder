@@ -1,0 +1,37 @@
+# Cadence / OpenAccess lock files
+*.cdslck*
+
+# Temporary and backup files
+*.oa-
+*.oa%
+*.cd-
+*.cd%
+.nfs*
+.tmp_*
+
+# Cadence logs
+*.log
+*.log.*
+CDS.log*
+panic*
+
+# Local Cadence caches
+*.oacache
+.cdsvmod
+
+# Cadence performance logs
+/.cadence/perf/
+
+# Generated simulation results
+/simulation/
+/psf/
+/results/
+
+# Generated verification results
+/drcRunDir/
+/lvsRunDir/
+/pexRunDir/
+
+# Other temporary files
+*~
+*.swp
