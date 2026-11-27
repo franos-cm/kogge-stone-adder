@@ -22,6 +22,11 @@ panic*
 # Cadence performance logs
 /.cadence/perf/
 
+# Cadence local editor preferences and history
+/.cadence/dfII/Navigator/
+/.cadence/dfII/history/
+/.cadence/dfII/opc/
+
 # Generated simulation results
 /simulation/
 /psf/

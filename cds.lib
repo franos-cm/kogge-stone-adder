@@ -1,2 +1,3 @@
 SOFTINCLUDE $HOME/cds.lib
 DEFINE Group37 ./Group37
+DEFINE samples $CDSHOME/tools/dfII/samples/cdslib/sample
