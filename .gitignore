@@ -35,3 +35,6 @@ panic*
 # Other temporary files
 *~
 *.swp
+.cadence/
+*.cdslck*
+**/maestro/results/
