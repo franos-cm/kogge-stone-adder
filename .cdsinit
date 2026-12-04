@@ -1,0 +1,8 @@
+; Schematic editor preferences
+envSetVal("schematic" "stubLength" 'int 1)
+
+; ADE simulation directories
+envSetVal("adexl.results" "saveResDir" 'string "./simulation")
+envSetVal("adexl.results" "saveDir" 'string "./simulation")
+
+printf("Group37 project configuration loaded.\n")

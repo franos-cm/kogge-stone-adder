@@ -19,13 +19,8 @@ panic*
 *.oacache
 .cdsvmod
 
-# Cadence performance logs
-/.cadence/perf/
-
-# Cadence local editor preferences and history
-/.cadence/dfII/Navigator/
-/.cadence/dfII/history/
-/.cadence/dfII/opc/
+# Cadence local folder
+/.cadence/
 
 # Generated simulation results
 /simulation/
