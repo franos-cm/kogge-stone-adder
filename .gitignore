@@ -38,3 +38,4 @@ panic*
 .cadence/
 *.cdslck*
 **/maestro/results/
+**/maestro/history/
