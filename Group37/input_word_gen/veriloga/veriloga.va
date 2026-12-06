@@ -1,0 +1,87 @@
+`include "constants.vams"
+`include "disciplines.vams"
+
+module input_word_gen(A, B, Cin);
+
+    output [15:0] A, B;
+    output Cin;
+
+    electrical [15:0] A, B;
+    electrical Cin;
+
+    parameter string A_init = "0000000000000000";
+    parameter string B_init = "0000000000000000";
+    parameter integer Cin_init = 0 from [0:1];
+
+    parameter string A_word = "1111111111111111";
+    parameter string B_word = "0000000000000000";
+    parameter integer Cin_word = 1 from [0:1];
+
+    parameter real VDD = 1.0;
+    parameter real Tlaunch = 2n;
+    parameter real Trise_in = 50p;
+    parameter real Tfall_in = 50p;
+
+    integer active;
+    integer a_initial, b_initial;
+    integer a_final, b_final;
+    integer j;
+
+    genvar i;
+
+    analog begin
+
+        @(initial_step) begin
+            active = 0;
+
+            if (A_init.len() != 16 ||
+                B_init.len() != 16 ||
+                A_word.len() != 16 ||
+                B_word.len() != 16)
+                $fatal(0, "Input words must contain exactly 16 bits.");
+
+            a_initial = 0;
+            b_initial = 0;
+            a_final = 0;
+            b_final = 0;
+
+            for (j = 0; j < 16; j = j + 1) begin
+                a_initial = (a_initial << 1)
+                          | (A_init.substr(j,j) == "1");
+
+                b_initial = (b_initial << 1)
+                          | (B_init.substr(j,j) == "1");
+
+                a_final = (a_final << 1)
+                        | (A_word.substr(j,j) == "1");
+
+                b_final = (b_final << 1)
+                        | (B_word.substr(j,j) == "1");
+            end
+        end
+
+        @(timer(Tlaunch))
+            active = 1;
+
+        for (i = 0; i < 16; i = i + 1) begin
+
+            V(A[i]) <+ transition(
+                VDD * (((active ? a_final : a_initial) >> i) & 1),
+                0, Trise_in, Tfall_in
+            );
+
+            V(B[i]) <+ transition(
+                VDD * (((active ? b_final : b_initial) >> i) & 1),
+                0, Trise_in, Tfall_in
+            );
+
+        end
+
+        V(Cin) <+ transition(
+            VDD * (active ? Cin_word : Cin_init),
+            0, Trise_in, Tfall_in
+        );
+
+    end
+
+endmodule

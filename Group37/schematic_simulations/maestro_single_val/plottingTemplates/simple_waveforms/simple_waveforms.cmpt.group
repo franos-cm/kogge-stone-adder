@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--StateFileType saveLoadState-->
+<topLevel>
+    <SimpleProp Name="stateFileVersion" Value="@(#)$CDS: virtuoso version IC23.1-64b 05/22/2024 07:43 (cpgbld16) $" Type="string" />
+    <SimpleProp Name="currentHistory" Value="/home/dicd26/dicd26017/ic-design/kogge-stone-adder/simulation/Group37/schematic_simulations/maestro_single_val/results/maestro/ExplorerRun.0" Type="stringValue" />
+    <SimpleProp Name="currentContext" Value="__historyDirStr__/1/single_input/psf" Type="stringValue" />
+    <IndexedProp Name="resultsDirMappingList">
+        <SimpleProp Name="__resDirStr_0" Value="/home/dicd26/dicd26017/ic-design/kogge-stone-adder/simulation/Group37/schematic_simulations/maestro_single_val/results/maestro/ExplorerRun.0/1/single_input/psf" Type="stringValue" />
+    </IndexedProp>
+    <IndexedProp Name="dependentExprsList">
+        <SimpleProp Name="E0" Value='riseTime(v(&quot;/Cout&quot; ?result &quot;tran&quot;)  0 nil 1 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E1" Value='fallTime(v(&quot;/Cout&quot; ?result &quot;tran&quot;)  1 nil 0 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E2" Value='riseTime(v(&quot;/S&lt;0&gt;&quot; ?result &quot;tran&quot;)  0 nil 1 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E3" Value='fallTime(v(&quot;/S&lt;0&gt;&quot; ?result &quot;tran&quot;)  1 nil 0 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E4" Value='riseTime(v(&quot;/S&lt;1&gt;&quot; ?result &quot;tran&quot;)  0 nil 1 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E5" Value='fallTime(v(&quot;/S&lt;1&gt;&quot; ?result &quot;tran&quot;)  1 nil 0 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E6" Value='riseTime(v(&quot;/S&lt;2&gt;&quot; ?result &quot;tran&quot;)  0 nil 1 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E7" Value='fallTime(v(&quot;/S&lt;2&gt;&quot; ?result &quot;tran&quot;)  1 nil 0 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E8" Value='riseTime(v(&quot;/S&lt;3&gt;&quot; ?result &quot;tran&quot;)  0 nil 1 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E9" Value='fallTime(v(&quot;/S&lt;3&gt;&quot; ?result &quot;tran&quot;)  1 nil 0 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E10" Value='riseTime(v(&quot;/S&lt;4&gt;&quot; ?result &quot;tran&quot;)  0 nil 1 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E11" Value='fallTime(v(&quot;/S&lt;4&gt;&quot; ?result &quot;tran&quot;)  1 nil 0 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E12" Value='riseTime(v(&quot;/S&lt;5&gt;&quot; ?result &quot;tran&quot;)  0 nil 1 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E13" Value='fallTime(v(&quot;/S&lt;5&gt;&quot; ?result &quot;tran&quot;)  1 nil 0 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E14" Value='riseTime(v(&quot;/S&lt;6&gt;&quot; ?result &quot;tran&quot;)  0 nil 1 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E15" Value='fallTime(v(&quot;/S&lt;6&gt;&quot; ?result &quot;tran&quot;)  1 nil 0 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E16" Value='riseTime(v(&quot;/S&lt;7&gt;&quot; ?result &quot;tran&quot;)  0 nil 1 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E17" Value='fallTime(v(&quot;/S&lt;7&gt;&quot; ?result &quot;tran&quot;)  1 nil 0 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E18" Value='riseTime(v(&quot;/S&lt;8&gt;&quot; ?result &quot;tran&quot;)  0 nil 1 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E19" Value='fallTime(v(&quot;/S&lt;8&gt;&quot; ?result &quot;tran&quot;)  1 nil 0 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E20" Value='riseTime(v(&quot;/S&lt;9&gt;&quot; ?result &quot;tran&quot;)  0 nil 1 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E21" Value='fallTime(v(&quot;/S&lt;9&gt;&quot; ?result &quot;tran&quot;)  1 nil 0 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E22" Value='riseTime(v(&quot;/S&lt;10&gt;&quot; ?result &quot;tran&quot;)  0 nil 1 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E23" Value='fallTime(v(&quot;/S&lt;10&gt;&quot; ?result &quot;tran&quot;)  1 nil 0 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E24" Value='riseTime(v(&quot;/S&lt;11&gt;&quot; ?result &quot;tran&quot;)  0 nil 1 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E25" Value='fallTime(v(&quot;/S&lt;11&gt;&quot; ?result &quot;tran&quot;)  1 nil 0 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E26" Value='riseTime(v(&quot;/S&lt;12&gt;&quot; ?result &quot;tran&quot;)  0 nil 1 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E27" Value='fallTime(v(&quot;/S&lt;12&gt;&quot; ?result &quot;tran&quot;)  1 nil 0 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E28" Value='riseTime(v(&quot;/S&lt;13&gt;&quot; ?result &quot;tran&quot;)  0 nil 1 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E29" Value='fallTime(v(&quot;/S&lt;13&gt;&quot; ?result &quot;tran&quot;)  1 nil 0 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E30" Value='riseTime(v(&quot;/S&lt;14&gt;&quot; ?result &quot;tran&quot;)  0 nil 1 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E31" Value='fallTime(v(&quot;/S&lt;14&gt;&quot; ?result &quot;tran&quot;)  1 nil 0 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E32" Value='riseTime(v(&quot;/S&lt;15&gt;&quot; ?result &quot;tran&quot;)  0 nil 1 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+        <SimpleProp Name="E33" Value='fallTime(v(&quot;/S&lt;15&gt;&quot; ?result &quot;tran&quot;)  1 nil 0 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
+    </IndexedProp>
+    <IndexedProp Name="_HISTORY_LIST_">
+        <SimpleProp Name="historyName" Value="ExplorerRun.0" Type="string" />
+        <IndexedProp Name="_TEST_LIST_">
+            <SimpleProp Name="testName" Value="single_input" Type="string" />
+        </IndexedProp>
+    </IndexedProp>
+    <SimpleProp Name="_PLACEHOLDER_HISTORY_" Value="ExplorerRun.0" Type="string" />
+    <IndexedProp Name="graphFileList">
+        <SimpleProp Value="simple_waveforms_0.cmpt" Type="stringValue" />
+    </IndexedProp>
+</topLevel>

@@ -1,3 +1,6 @@
+; Project root
+setShellEnvVar(strcat("PROJECT_ROOT=" getWorkingDir()))
+
 ; Schematic editor preferences
 envSetVal("schematic" "stubLength" 'int 1)
 
@@ -5,4 +8,4 @@ envSetVal("schematic" "stubLength" 'int 1)
 envSetVal("adexl.results" "saveResDir" 'string "./simulation")
 envSetVal("adexl.results" "saveDir" 'string "./simulation")
 
-printf("Group37 project configuration loaded.\n")
+printf("Kogge-Stone project configuration loaded.\n")

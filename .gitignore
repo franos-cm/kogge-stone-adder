@@ -8,34 +8,33 @@
 *.cd%
 .nfs*
 .tmp_*
+*~
+*.swp
+*.bak
 
 # Cadence logs
 *.log
 *.log.*
 CDS.log*
 panic*
+/logs_*/
 
-# Local Cadence caches
+# Local Cadence caches and settings
 *.oacache
 .cdsvmod
-
-# Cadence local folder
-/.cadence/
+.cadence/
 
 # Generated simulation results
 /simulation/
 /psf/
 /results/
+/kogge_stone16_run*/
+
+# Generated ADE results and history
+**/maestro*/results/
+**/maestro*/history/
 
 # Generated verification results
 /drcRunDir/
 /lvsRunDir/
 /pexRunDir/
-
-# Other temporary files
-*~
-*.swp
-.cadence/
-*.cdslck*
-**/maestro/results/
-**/maestro/history/
