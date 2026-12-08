@@ -1,3 +1,4 @@
+load(strcat(getShellEnvVar("HOME") "/.cdsinit"))
 ; Project root
 setShellEnvVar(strcat("PROJECT_ROOT=" getWorkingDir()))
 
