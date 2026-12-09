@@ -155,10 +155,10 @@
 						<value>90n</value>
 					</var>
 					<var>Wn2
-						<value>400n:50n:1000n</value>
+						<value>285n</value>
 					</var>
 					<var>Wp1
-						<value>90n</value>
+						<value>150n</value>
 					</var>
 					<var>VA1
 						<value>0</value>
@@ -172,12 +172,48 @@
 					<var>VB2
 						<value>1</value>
 					</var>
+					<var>Wp2
+						<value>1.6*Wn2</value>
+					</var>
+					<var>Ln3
+						<value>50n</value>
+					</var>
+					<var>Lp3
+						<value>50n</value>
+					</var>
+					<var>Wn3
+						<value>850n</value>
+					</var>
+					<var>Wp3
+						<value>1.6*Wn3</value>
+					</var>
 				</vars>
 				<outputs>
 					<output>t_rise
 						<evalType>point</evalType>
 					</output>
 					<output>t_fall
+						<evalType>point</evalType>
+					</output>
+					<output>tp_A_1
+						<evalType>point</evalType>
+					</output>
+					<output>tp_A_2
+						<evalType>point</evalType>
+					</output>
+					<output>tp_B_1
+						<evalType>point</evalType>
+					</output>
+					<output>tp_B_2
+						<evalType>point</evalType>
+					</output>
+					<output>tp_buf_1
+						<evalType>point</evalType>
+					</output>
+					<output>tp_buf_2
+						<evalType>point</evalType>
+					</output>
+					<output>E_VDD
 						<evalType>point</evalType>
 					</output>
 				</outputs>
