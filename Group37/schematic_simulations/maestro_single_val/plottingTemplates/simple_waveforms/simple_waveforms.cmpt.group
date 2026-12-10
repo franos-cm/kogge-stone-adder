@@ -5,7 +5,8 @@
     <SimpleProp Name="currentHistory" Value="/home/dicd26/dicd26017/ic-design/kogge-stone-adder/simulation/Group37/schematic_simulations/maestro_single_val/results/maestro/ExplorerRun.0" Type="stringValue" />
     <SimpleProp Name="currentContext" Value="__historyDirStr__/1/single_input/psf" Type="stringValue" />
     <IndexedProp Name="resultsDirMappingList">
-        <SimpleProp Name="__resDirStr_0" Value="/home/dicd26/dicd26017/ic-design/kogge-stone-adder/simulation/Group37/schematic_simulations/maestro_single_val/results/maestro/ExplorerRun.0/1/single_input/psf" Type="stringValue" />
+        <SimpleProp Name="__resDirStr_0" Value="/home/dicd26/dicd26017/ic-design/kogge-stone-adder/simulation/Group37/schematic_simulations/maestro_single_val/results/maestro/ExplorerRun.0/psf/single_input/psf" Type="stringValue" />
+        <SimpleProp Name="__resDirStr_1" Value="/home/dicd26/dicd26017/ic-design/kogge-stone-adder/simulation/Group37/schematic_simulations/maestro_single_val/results/maestro/ExplorerRun.0/1/single_input/psf" Type="stringValue" />
     </IndexedProp>
     <IndexedProp Name="dependentExprsList">
         <SimpleProp Name="E0" Value='riseTime(v(&quot;/Cout&quot; ?result &quot;tran&quot;)  0 nil 1 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />

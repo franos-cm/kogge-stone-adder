@@ -115,7 +115,7 @@
 				<value></value>
 				<plottingtemplate>simple_waveforms
 					<templatehistory>ExplorerRun.0</templatehistory>
-					<templatetime>Dec  5 22:26:57 2026</templatetime>
+					<templatetime>Dec 10 22:29:53 2026</templatetime>
 					<templatecomment></templatecomment>
 					<templatelocation>/home/dicd26/dicd26017/ic-design/kogge-stone-adder/Group37/schematic_simulations/maestro_single_val/plottingTemplates/</templatelocation>
 				</plottingtemplate>
@@ -487,6 +487,171 @@
 						<value>Digital Outputs</value>
 						<testname>single_input</testname>
 						<resname>Cout</resname>
+					</output>
+					<output>single_input.Cin_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>Cin_analog</resname>
+					</output>
+					<output>single_input.A0_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>A0_analog</resname>
+					</output>
+					<output>single_input.A1_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>A1_analog</resname>
+					</output>
+					<output>single_input.A2_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>A2_analog</resname>
+					</output>
+					<output>single_input.A3_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>A3_analog</resname>
+					</output>
+					<output>single_input.A4_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>A4_analog</resname>
+					</output>
+					<output>single_input.A5_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>A5_analog</resname>
+					</output>
+					<output>single_input.A6_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>A6_analog</resname>
+					</output>
+					<output>single_input.A7_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>A7_analog</resname>
+					</output>
+					<output>single_input.A8_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>A8_analog</resname>
+					</output>
+					<output>single_input.A9_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>A9_analog</resname>
+					</output>
+					<output>single_input.A10_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>A10_analog</resname>
+					</output>
+					<output>single_input.A11_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>A11_analog</resname>
+					</output>
+					<output>single_input.A12_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>A12_analog</resname>
+					</output>
+					<output>single_input.A13_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>A13_analog</resname>
+					</output>
+					<output>single_input.A14_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>A14_analog</resname>
+					</output>
+					<output>single_input.A15_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>A15_analog</resname>
+					</output>
+					<output>single_input.B0_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>B0_analog</resname>
+					</output>
+					<output>single_input.B1_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>B1_analog</resname>
+					</output>
+					<output>single_input.B2_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>B2_analog</resname>
+					</output>
+					<output>single_input.B3_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>B3_analog</resname>
+					</output>
+					<output>single_input.B4_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>B4_analog</resname>
+					</output>
+					<output>single_input.B5_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>B5_analog</resname>
+					</output>
+					<output>single_input.B6_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>B6_analog</resname>
+					</output>
+					<output>single_input.B7_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>B7_analog</resname>
+					</output>
+					<output>single_input.B8_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>B8_analog</resname>
+					</output>
+					<output>single_input.B9_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>B9_analog</resname>
+					</output>
+					<output>single_input.B10_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>B10_analog</resname>
+					</output>
+					<output>single_input.B11_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>B11_analog</resname>
+					</output>
+					<output>single_input.B12_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>B12_analog</resname>
+					</output>
+					<output>single_input.B13_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>B13_analog</resname>
+					</output>
+					<output>single_input.B14_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>B14_analog</resname>
+					</output>
+					<output>single_input.B15_analog
+						<value>Analog Inputs</value>
+						<testname>single_input</testname>
+						<resname>B15_analog</resname>
 					</output>
 					<output>single_input.S0_analog
 						<value>Analog Outputs</value>
@@ -1603,90 +1768,180 @@
 						<testname>single_input</testname>
 						<resname>t_inv_3_7_OUT</resname>
 					</output>
-					<output>single_input.t_post_0_S0
+					<output>single_input.t_post_0_Y
 						<value>Postproc</value>
 						<testname>single_input</testname>
-						<resname>t_post_0_S0</resname>
+						<resname>t_post_0_Y</resname>
 					</output>
-					<output>single_input.t_post_1_S1
+					<output>single_input.t_post_1_Y
 						<value>Postproc</value>
 						<testname>single_input</testname>
-						<resname>t_post_1_S1</resname>
+						<resname>t_post_1_Y</resname>
 					</output>
-					<output>single_input.t_post_2_S2
+					<output>single_input.t_post_2_Y
 						<value>Postproc</value>
 						<testname>single_input</testname>
-						<resname>t_post_2_S2</resname>
+						<resname>t_post_2_Y</resname>
 					</output>
-					<output>single_input.t_post_3_S3
+					<output>single_input.t_post_3_Y
 						<value>Postproc</value>
 						<testname>single_input</testname>
-						<resname>t_post_3_S3</resname>
+						<resname>t_post_3_Y</resname>
 					</output>
-					<output>single_input.t_post_4_S4
+					<output>single_input.t_post_4_Y
 						<value>Postproc</value>
 						<testname>single_input</testname>
-						<resname>t_post_4_S4</resname>
+						<resname>t_post_4_Y</resname>
 					</output>
-					<output>single_input.t_post_5_S5
+					<output>single_input.t_post_5_Y
 						<value>Postproc</value>
 						<testname>single_input</testname>
-						<resname>t_post_5_S5</resname>
+						<resname>t_post_5_Y</resname>
 					</output>
-					<output>single_input.t_post_6_S6
+					<output>single_input.t_post_6_Y
 						<value>Postproc</value>
 						<testname>single_input</testname>
-						<resname>t_post_6_S6</resname>
+						<resname>t_post_6_Y</resname>
 					</output>
-					<output>single_input.t_post_7_S7
+					<output>single_input.t_post_7_Y
 						<value>Postproc</value>
 						<testname>single_input</testname>
-						<resname>t_post_7_S7</resname>
+						<resname>t_post_7_Y</resname>
 					</output>
-					<output>single_input.t_post_8_S8
+					<output>single_input.t_post_8_Y
 						<value>Postproc</value>
 						<testname>single_input</testname>
-						<resname>t_post_8_S8</resname>
+						<resname>t_post_8_Y</resname>
 					</output>
-					<output>single_input.t_post_9_S9
+					<output>single_input.t_post_9_Y
 						<value>Postproc</value>
 						<testname>single_input</testname>
-						<resname>t_post_9_S9</resname>
+						<resname>t_post_9_Y</resname>
 					</output>
-					<output>single_input.t_post_10_S10
+					<output>single_input.t_post_10_Y
 						<value>Postproc</value>
 						<testname>single_input</testname>
-						<resname>t_post_10_S10</resname>
+						<resname>t_post_10_Y</resname>
 					</output>
-					<output>single_input.t_post_11_S11
+					<output>single_input.t_post_11_Y
 						<value>Postproc</value>
 						<testname>single_input</testname>
-						<resname>t_post_11_S11</resname>
+						<resname>t_post_11_Y</resname>
 					</output>
-					<output>single_input.t_post_12_S12
+					<output>single_input.t_post_12_Y
 						<value>Postproc</value>
 						<testname>single_input</testname>
-						<resname>t_post_12_S12</resname>
+						<resname>t_post_12_Y</resname>
 					</output>
-					<output>single_input.t_post_13_S13
+					<output>single_input.t_post_13_Y
 						<value>Postproc</value>
 						<testname>single_input</testname>
-						<resname>t_post_13_S13</resname>
+						<resname>t_post_13_Y</resname>
 					</output>
-					<output>single_input.t_post_14_S14
+					<output>single_input.t_post_14_Y
 						<value>Postproc</value>
 						<testname>single_input</testname>
-						<resname>t_post_14_S14</resname>
+						<resname>t_post_14_Y</resname>
 					</output>
-					<output>single_input.t_post_15_S15
+					<output>single_input.t_post_15_Y
 						<value>Postproc</value>
 						<testname>single_input</testname>
-						<resname>t_post_15_S15</resname>
+						<resname>t_post_15_Y</resname>
 					</output>
-					<output>single_input.t_post_16_Cout
+					<output>single_input.t_post_16_Gnext
 						<value>Postproc</value>
 						<testname>single_input</testname>
-						<resname>t_post_16_Cout</resname>
+						<resname>t_post_16_Gnext</resname>
+					</output>
+					<output>single_input.t_post_inv_OUT
+						<value>Postproc</value>
+						<testname>single_input</testname>
+						<resname>t_post_inv_OUT</resname>
+					</output>
+					<output>single_input.t_output_S0
+						<value>Outputs</value>
+						<testname>single_input</testname>
+						<resname>t_output_S0</resname>
+					</output>
+					<output>single_input.t_output_S1
+						<value>Outputs</value>
+						<testname>single_input</testname>
+						<resname>t_output_S1</resname>
+					</output>
+					<output>single_input.t_output_S2
+						<value>Outputs</value>
+						<testname>single_input</testname>
+						<resname>t_output_S2</resname>
+					</output>
+					<output>single_input.t_output_S3
+						<value>Outputs</value>
+						<testname>single_input</testname>
+						<resname>t_output_S3</resname>
+					</output>
+					<output>single_input.t_output_S4
+						<value>Outputs</value>
+						<testname>single_input</testname>
+						<resname>t_output_S4</resname>
+					</output>
+					<output>single_input.t_output_S5
+						<value>Outputs</value>
+						<testname>single_input</testname>
+						<resname>t_output_S5</resname>
+					</output>
+					<output>single_input.t_output_S6
+						<value>Outputs</value>
+						<testname>single_input</testname>
+						<resname>t_output_S6</resname>
+					</output>
+					<output>single_input.t_output_S7
+						<value>Outputs</value>
+						<testname>single_input</testname>
+						<resname>t_output_S7</resname>
+					</output>
+					<output>single_input.t_output_S8
+						<value>Outputs</value>
+						<testname>single_input</testname>
+						<resname>t_output_S8</resname>
+					</output>
+					<output>single_input.t_output_S9
+						<value>Outputs</value>
+						<testname>single_input</testname>
+						<resname>t_output_S9</resname>
+					</output>
+					<output>single_input.t_output_S10
+						<value>Outputs</value>
+						<testname>single_input</testname>
+						<resname>t_output_S10</resname>
+					</output>
+					<output>single_input.t_output_S11
+						<value>Outputs</value>
+						<testname>single_input</testname>
+						<resname>t_output_S11</resname>
+					</output>
+					<output>single_input.t_output_S12
+						<value>Outputs</value>
+						<testname>single_input</testname>
+						<resname>t_output_S12</resname>
+					</output>
+					<output>single_input.t_output_S13
+						<value>Outputs</value>
+						<testname>single_input</testname>
+						<resname>t_output_S13</resname>
+					</output>
+					<output>single_input.t_output_S14
+						<value>Outputs</value>
+						<testname>single_input</testname>
+						<resname>t_output_S14</resname>
+					</output>
+					<output>single_input.t_output_S15
+						<value>Outputs</value>
+						<testname>single_input</testname>
+						<resname>t_output_S15</resname>
+					</output>
+					<output>single_input.t_output_Cout
+						<value>Outputs</value>
+						<testname>single_input</testname>
+						<resname>t_output_Cout</resname>
 					</output>
 				</outputs>
 			</customcol>
@@ -1696,10 +1951,10 @@
 				<filter>Timings
 					<columnfilter>Category
 						<filtertype>numeric</filtertype>
-						<filtervalue>Inputs Preproc Stage Postproc</filtervalue>
+						<filtervalue>Inputs Preproc Stage Postproc Outputs</filtervalue>
 						<findwith>Any Of The Words</findwith>
 						<matchword>Prefix</matchword>
-						<usingcase>Insensitive Match</usingcase>
+						<usingcase>Sensitive Match</usingcase>
 					</columnfilter>
 				</filter>
 				<filter>Results
@@ -1715,7 +1970,7 @@
 		</resultsviews>
 		<useresultsviewfilters>
 			<useresultsviewfilter>outputSetup
-				<value>Results</value>
+				<value>Timings</value>
 			</useresultsviewfilter>
 		</useresultsviewfilters>
 	</active>
