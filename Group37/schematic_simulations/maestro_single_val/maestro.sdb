@@ -64,29 +64,53 @@
 					<var>Tfall_in
 						<value>50p</value>
 					</var>
-					<var>A_init
-						<value>"0000000000000000"</value>
-					</var>
-					<var>A_word
-						<value>"1111111111111111"</value>
-					</var>
-					<var>B_init
-						<value>"0000000000000000"</value>
-					</var>
-					<var>B_word
-						<value>"0000000000000000"</value>
-					</var>
-					<var>Cin_init
-						<value>0</value>
-					</var>
-					<var>Cin_word
-						<value>1</value>
-					</var>
 					<var>Cload
 						<value>40f</value>
 					</var>
+					<var>A_init
+						<value>"0000", "0000", "AAAA", "5555"</value>
+					</var>
+					<var>A_word
+						<value>"FFFF", "FFFF", "AAAA", "AAAA"</value>
+					</var>
+					<var>B_init
+						<value>"0000", "FFFF", "5555", "AAAA"</value>
+					</var>
+					<var>B_word
+						<value>"0000", "0000", "5555", "5555"</value>
+					</var>
+					<var>Cin_init
+						<value>0, 0, 0, 0</value>
+					</var>
+					<var>Cin_word
+						<value>1, 1, 1, 1</value>
+					</var>
 				</vars>
 				<outputs></outputs>
+				<variablesets>
+					<variableset>0
+						<vars>
+							<var>A_init
+								<value></value>
+							</var>
+							<var>A_word
+								<value></value>
+							</var>
+							<var>B_init
+								<value></value>
+							</var>
+							<var>B_word
+								<value></value>
+							</var>
+							<var>Cin_init
+								<value></value>
+							</var>
+							<var>Cin_word
+								<value></value>
+							</var>
+						</vars>
+					</variableset>
+				</variablesets>
 			</test>
 		</tests>
 		<disabledtests></disabledtests>
@@ -1970,10 +1994,47 @@
 		</resultsviews>
 		<useresultsviewfilters>
 			<useresultsviewfilter>outputSetup
-				<value>Timings</value>
+				<value>Results</value>
 			</useresultsviewfilter>
 		</useresultsviewfilters>
+		<sortVariableValues>0</sortVariableValues>
+		<uselocalrdbdir>true</uselocalrdbdir>
+		<blocalrdbdir>/dev/shm/es-tahiti.ele.tue.nl_dicd26017223895/Group37/schematic_simulations/maestro_single_val/results/maestro/maestro.rdb</blocalrdbdir>
 	</active>
 	<history>History
+		<resultsviews>
+			<resultsview>Detail
+				<filter>Delay
+					<columnfilter>Output
+						<filtertype>text</filtertype>
+						<filtervalue>Total_delay</filtervalue>
+						<findwith>All Of The Words</findwith>
+						<matchword>Substring</matchword>
+						<usingcase>Insensitive Match</usingcase>
+					</columnfilter>
+					<configfilter>Test,Spec/Weight,Scalar Expressions,Waveform Expressions,User-Defined Columns</configfilter>
+				</filter>
+				<filter>Timings
+					<columnfilter>Category
+						<filtertype>text</filtertype>
+						<filtervalue>Inputs Preproc Stage Postproc Outputs</filtervalue>
+						<findwith>Any Of The Words</findwith>
+						<matchword>Prefix</matchword>
+						<usingcase>Sensitive Match</usingcase>
+					</columnfilter>
+					<configfilter>Scalar Expressions,Waveform Expressions,User-Defined Columns</configfilter>
+					<columnfilter>Point
+						<filtertype>numeric</filtertype>
+						<filtervalue>1</filtervalue>
+						<findwith>All Of The Words</findwith>
+						<matchword>Substring</matchword>
+						<usingcase>Insensitive Match</usingcase>
+					</columnfilter>
+				</filter>
+			</resultsview>
+		</resultsviews>
 	</history>
+	<resultsname>/dev/shm/es-tahiti.ele.tue.nl_dicd26017223895/Group37/schematic_simulations/maestro_single_val/results/maestro/maestro.rdb</resultsname>
+	<simresults>/dev/shm/es-tahiti.ele.tue.nl_dicd26017223895/Group37/schematic_simulations/maestro_single_val/results/maestro/maestro.rdb</simresults>
+	<resultsisuserpath>1</resultsisuserpath>
 </setupdb>

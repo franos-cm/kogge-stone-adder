@@ -25,7 +25,10 @@ module input_word_gen(A, B, Cin);
     integer active;
     integer a_initial, b_initial;
     integer a_final, b_final;
-    integer j;
+
+    integer j, k;
+    integer n, radix, decoded, digit, ascii;
+    string word_text, char_text;
 
     genvar i;
 
@@ -34,29 +37,52 @@ module input_word_gen(A, B, Cin);
         @(initial_step) begin
             active = 0;
 
-            if (A_init.len() != 16 ||
-                B_init.len() != 16 ||
-                A_word.len() != 16 ||
-                B_word.len() != 16)
-                $fatal(0, "Input words must contain exactly 16 bits.");
+            for (k = 0; k < 4; k = k + 1) begin
 
-            a_initial = 0;
-            b_initial = 0;
-            a_final = 0;
-            b_final = 0;
+                case (k)
+                    0: word_text = A_init;
+                    1: word_text = B_init;
+                    2: word_text = A_word;
+                    3: word_text = B_word;
+                endcase
 
-            for (j = 0; j < 16; j = j + 1) begin
-                a_initial = (a_initial << 1)
-                          | (A_init.substr(j,j) == "1");
+                n = word_text.len();
 
-                b_initial = (b_initial << 1)
-                          | (B_init.substr(j,j) == "1");
+                if (n == 16)
+                    radix = 2;
+                else if (n == 4)
+                    radix = 16;
+                else
+                    $fatal(0, "Expected 16 binary or 4 hexadecimal digits: %s", word_text);
 
-                a_final = (a_final << 1)
-                        | (A_word.substr(j,j) == "1");
+                decoded = 0;
 
-                b_final = (b_final << 1)
-                        | (B_word.substr(j,j) == "1");
+                for (j = 0; j < n; j = j + 1) begin
+                    char_text = word_text.substr(j,j);
+                    ascii = char_text.getc();
+
+                    if (ascii >= 48 && ascii <= 57)
+                        digit = ascii - 48;
+                    else if (ascii >= 65 && ascii <= 70)
+                        digit = ascii - 65 + 10;
+                    else if (ascii >= 97 && ascii <= 102)
+                        digit = ascii - 97 + 10;
+                    else
+                        digit = -1;
+
+                    if (digit < 0 || digit >= radix)
+                        $fatal(0, "Invalid digit in input word: %s", word_text);
+
+                    decoded = decoded * radix + digit;
+                end
+
+                case (k)
+                    0: a_initial = decoded;
+                    1: b_initial = decoded;
+                    2: a_final   = decoded;
+                    3: b_final   = decoded;
+                endcase
+
             end
         end
 
