@@ -47,14 +47,7 @@
 						<value>40f</value>
 					</var>
 				</vars>
-				<outputs>
-					<output>Cin
-						<evalType>point</evalType>
-					</output>
-					<output>Cout
-						<evalType>point</evalType>
-					</output>
-				</outputs>
+				<outputs></outputs>
 			</test>
 		</tests>
 		<disabledtests></disabledtests>
@@ -64,10 +57,10 @@
 		</checksasserts>
 		<plottingoptions>
 			<plottingoption>waveformtemplate
-				<value>digital_waveforms</value>
+				<value>(None)</value>
 			</plottingoption>
 			<plottingoption>plottingmode
-				<value>Replace</value>
+				<value>Append</value>
 			</plottingoption>
 			<plottingoption>plottype
 				<value>None</value>
@@ -80,32 +73,32 @@
 			</plottingoption>
 			<plottingoption>allplottingtemplates
 				<value></value>
-				<plottingtemplate>digital_waveforms
+				<plottingtemplate>simple_waveforms
 					<templatehistory>ExplorerRun.0</templatehistory>
-					<templatetime>Dec  5 19:29:44 2026</templatetime>
+					<templatetime>Dec 15 15:30:49 2026</templatetime>
 					<templatecomment></templatecomment>
-					<templatelocation>/home/dicd26/dicd26017/ic-design/kogge-stone-adder/Group37/schematic_simulations/maestro/plottingTemplates/</templatelocation>
+					<templatelocation>/home/dicd26/dicd26017/ic-design/kogge-stone-adder/Group37/schematic_simulations/maestro_rand_vals/plottingTemplates/</templatelocation>
 				</plottingtemplate>
 			</plottingoption>
 			<plottingoption>defaultplottingtemplate
 				<value></value>
 				<historydefault>ExplorerRun.0
-					<value>digital_waveforms</value>
+					<value>simple_waveforms</value>
 				</historydefault>
 			</plottingoption>
 			<plottingoption>distributedplot_enabled
 				<value>no</value>
 			</plottingoption>
 			<plottingoption>autoplotmode
-				<value>Replace</value>
+				<value>Append</value>
 			</plottingoption>
 		</plottingoptions>
 		<exploreroptions>
 			<exploreroption>waveformtemplate
-				<value>digital_waveforms</value>
+				<value>(None)</value>
 			</exploreroption>
 			<exploreroption>autoplotmode
-				<value>Replace</value>
+				<value>Append</value>
 			</exploreroption>
 			<exploreroption>plottype
 				<value>Auto</value>

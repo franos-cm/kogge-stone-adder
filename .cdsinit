@@ -1,5 +1,7 @@
+; Load .cdsinit from home dir
 load(strcat(getShellEnvVar("HOME") "/.cdsinit"))
-; Project root
+
+; Set project root
 setShellEnvVar(strcat("PROJECT_ROOT=" getWorkingDir()))
 
 ; Schematic editor preferences

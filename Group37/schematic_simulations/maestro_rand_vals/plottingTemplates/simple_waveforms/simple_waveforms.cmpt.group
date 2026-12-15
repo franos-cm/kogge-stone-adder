@@ -2,10 +2,10 @@
 <!--StateFileType saveLoadState-->
 <topLevel>
     <SimpleProp Name="stateFileVersion" Value="@(#)$CDS: virtuoso version IC23.1-64b 05/22/2024 07:43 (cpgbld16) $" Type="string" />
-    <SimpleProp Name="currentHistory" Value="/home/dicd26/dicd26017/ic-design/kogge-stone-adder/simulation/Group37/schematic_simulations/maestro/results/maestro/ExplorerRun.0" Type="stringValue" />
+    <SimpleProp Name="currentHistory" Value="/home/dicd26/dicd26017/ic-design/kogge-stone-adder/simulation/Group37/schematic_simulations/maestro_rand_vals/results/maestro/ExplorerRun.0" Type="stringValue" />
     <SimpleProp Name="currentContext" Value="__historyDirStr__/1/rand-inputs/psf" Type="stringValue" />
     <IndexedProp Name="resultsDirMappingList">
-        <SimpleProp Name="__resDirStr_0" Value="/home/dicd26/dicd26017/ic-design/kogge-stone-adder/simulation/Group37/schematic_simulations/maestro/results/maestro/ExplorerRun.0/1/rand-inputs/psf" Type="stringValue" />
+        <SimpleProp Name="__resDirStr_0" Value="/home/dicd26/dicd26017/ic-design/kogge-stone-adder/simulation/Group37/schematic_simulations/maestro_rand_vals/results/maestro/ExplorerRun.0/1/rand-inputs/psf" Type="stringValue" />
     </IndexedProp>
     <IndexedProp Name="dependentExprsList">
         <SimpleProp Name="E0" Value='riseTime(v(&quot;/Cout&quot; ?result &quot;tran&quot;)  0 nil 1 nil 10 90 nil &quot;time&quot; )' Type="stringValue" />
@@ -51,6 +51,6 @@
     </IndexedProp>
     <SimpleProp Name="_PLACEHOLDER_HISTORY_" Value="ExplorerRun.0" Type="string" />
     <IndexedProp Name="graphFileList">
-        <SimpleProp Value="digital_waveforms_0.cmpt" Type="stringValue" />
+        <SimpleProp Value="simple_waveforms_0.cmpt" Type="stringValue" />
     </IndexedProp>
 </topLevel>
