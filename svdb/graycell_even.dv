@@ -1,0 +1,6 @@
+# CALIBRE-LVS DISCREPANCY VIEWER TCL FILE 
+# FILE: svdb/graycell_even.dv
+dv_start matched                                  
+dv_cell {graycell_even} {graycell_even} matched
+dv_obj_count -transformed_nets {6 6} -transformed_inst {3 3} -transformed_port {6 6}
+dv_end

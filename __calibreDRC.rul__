@@ -1,0 +1,24 @@
+//
+//  Rule file generated on Mon Dec 21 01:24:50 2026
+//  by Calibre Interactive v2023.4_17.10    Mon Oct 2 13:59:27 PDT 2023
+//
+//      *** PLEASE DO NOT MODIFY THIS FILE ***
+//
+//
+
+LAYOUT PATH "graycell_even.calibre.db"
+LAYOUT SYSTEM GDSII
+LAYOUT PRIMARY "graycell_even"
+
+DRC RESULTS DATABASE "graycell_even.drc.results" ASCII
+DRC CELL NAME YES CELL SPACE XFORM
+
+DRC SUMMARY REPORT "graycell_even.drc.summary" REPLACE HIER
+
+DRC MAXIMUM RESULTS 1000
+
+DRC MAXIMUM VERTEX 4096
+
+DRC ICSTATION YES
+
+INCLUDE "/home/dicd26/dicd26012/_calibreDRC.rul_"

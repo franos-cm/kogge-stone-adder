@@ -1,0 +1,14 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "graycell_even"
+  repList "auCdl schematic"
+  stopList "auCdl"
+  hierDelim "."
+  netlistDir "/home/dicd26/dicd26012/kogge-stone-adder"
+ )
+( model
+( "Group37/graycell_even/schematic" "graycell_even" )
+ )
+( "graycell_even" "ihnl/cds0/map" )
+ )

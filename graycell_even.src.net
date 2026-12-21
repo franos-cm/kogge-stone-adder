@@ -1,0 +1,32 @@
+************************************************************************
+* auCdl Netlist:
+* 
+* Library Name:  Group37
+* Top Cell Name: graycell_even
+* View Name:     schematic
+* Netlisted on:  Dec 21 01:33:43 2026
+************************************************************************
+
+*.EQUATION
+*.SCALE METER
+*.MEGA
+.PARAM
+
+
+
+************************************************************************
+* Library Name: Group37
+* Cell Name:    graycell_even
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT graycell_even GND Gnext VDD _G_curr _G_low _P_curr
+*.PININFO _G_curr:I _G_low:I _P_curr:I Gnext:O GND:B VDD:B
+MM2 Gnext _P_curr net1 GND NMOS_VTG W=180.0n L=50n m=1
+MM1 Gnext _G_low net1 GND NMOS_VTG W=180.0n L=50n m=1
+MM0 net1 _G_curr GND GND NMOS_VTG W=180.0n L=50n m=1
+MM5 Gnext _G_curr VDD VDD PMOS_VTG W=150.0n L=50n m=1
+MM4 net13 _G_low VDD VDD PMOS_VTG W=300n L=50n m=1
+MM3 Gnext _P_curr net13 VDD PMOS_VTG W=300n L=50n m=1
+.ENDS
+

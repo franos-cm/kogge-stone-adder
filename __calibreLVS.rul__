@@ -1,0 +1,28 @@
+//
+//  Rule file generated on Mon Dec 21 01:33:43 2026
+//  by Calibre Interactive v2023.4_17.10    Mon Oct 2 13:59:27 PDT 2023
+//
+//      *** PLEASE DO NOT MODIFY THIS FILE ***
+//
+//
+
+LAYOUT PATH "graycell_even.calibre.db"
+LAYOUT SYSTEM GDSII
+LAYOUT PRIMARY "graycell_even"
+
+SOURCE PATH "graycell_even.src.net"
+SOURCE SYSTEM SPICE
+SOURCE PRIMARY "graycell_even"
+
+MASK SVDB DIRECTORY "svdb" QUERY
+
+LVS REPORT "graycell_even.lvs.report"
+
+LVS EXECUTE ERC YES
+
+ERC RESULTS DATABASE "graycell_even.erc.results"
+ERC CELL NAME YES CELL SPACE XFORM
+
+DRC ICSTATION YES
+
+INCLUDE "/home/dicd26/dicd26012/_calibreLVS.rul_"
