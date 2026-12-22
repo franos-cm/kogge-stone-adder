@@ -1,0 +1,35 @@
+//  Runset file generated on Tue Dec 22 20:08:01 2026
+//  by Calibre Interactive v2023.4_17.10    Mon Oct 2 13:59:27 PDT 2023
+//
+//      *** PLEASE DO NOT MODIFY THIS FILE ***
+//
+//
+
+lvs.rulesFile.value = "/opt/tools/technology/ncsu/FreePDK45/ncsu_basekit/techfile/calibre/calibreLVS.rul"
+lvs.runDir.value = "$PROJECT_ROOT/calibre/lvs"
+lvs.layout.layoutFile.value = "inv.calibre.db"
+cmn.layout.defFiles.value = [ "inv.def" ]
+lvs.layout.topCellLibrary.value = "Group37"
+cmn.layout.topCellLibraryFDI.value = "Group37"
+lvs.layout.topCell.value = "inv"
+lvs.layout.topCellView.value = "layout_g37_narrow"
+cmn.layout.topCellViewFDI.value = "layout_g37_narrow"
+lvs.layout.layoutNetlist.value = "inv.sp"
+lvs.source2.sourceFile.value = "inv.sp"
+lvs.source2.topCellLibrary.value = "Group37"
+lvs.source2.topCellLibraryFDI.value = "Group37"
+lvs.source2.topCell.value = "inv"
+lvs.source2.topCellFDI.value = "inv"
+lvs.source2.topCellView.value = "schematic"
+lvs.source2.topCellViewFDI.value = "schematic"
+lvs.source.sourceFile.value = "inv.src.net"
+lvs.source.topCellLibrary.value = "Group37"
+lvs.source.topCellLibraryFDI.value = "Group37"
+lvs.source.topCell.value = "inv"
+lvs.source.topCellFDI.value = "inv"
+lvs.source.topCellView.value = "schematic"
+lvs.source.topCellViewFDI.value = "schematic"
+lvs.reports.lvsReport.value = "inv.lvs.report"
+lvs.ercdb.resultsFile.value = "inv.erc.results"
+lvs.ercSummaryReport.report.value = "inv.erc.summary"
+

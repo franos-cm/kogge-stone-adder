@@ -66,3 +66,7 @@ panic*
 /map/
 /netlist
 /si.env
+
+# Calibre generated verification files
+/calibre/drc/
+/calibre/lvs/

@@ -1,0 +1,21 @@
+//  Runset file generated on Tue Dec 22 19:56:36 2026
+//  by Calibre Interactive v2023.4_17.10    Mon Oct 2 13:59:27 PDT 2023
+//
+//      *** PLEASE DO NOT MODIFY THIS FILE ***
+//
+//
+
+drc.rulesFile.value = "/opt/tools/technology/ncsu/FreePDK45/ncsu_basekit/techfile/calibre/calibreDRC.rul"
+drc.runDir.value = "$PROJECT_ROOT/calibre/drc"
+drc.layout.layoutFile.value = "inv.calibre.db"
+cmn.layout.defFiles.value = [ "inv.def" ]
+drc.layout.topCellLibrary.value = "Group37"
+cmn.layout.topCellLibraryFDI.value = "Group37"
+drc.layout.topCell.value = "inv"
+drc.layout.topCellView.value = "layout_g37_narrow"
+cmn.layout.topCellViewFDI.value = "layout_g37_narrow"
+drc.drcdb.resultsFile.value = "inv.drc.results"
+drc.reports.drcSummaryReport.value = "inv.drc.summary"
+drc.rhdb.fileName.value = "inv.rhdb"
+drc.dfmDefaults.resultsFile.value = "inv.dfmDefaults.db"
+
