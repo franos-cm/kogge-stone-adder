@@ -38,3 +38,31 @@ panic*
 /drcRunDir/
 /lvsRunDir/
 /pexRunDir/
+
+# Calibre Interactive session files
+/.cgidrcdb
+/.cgilvsdb
+
+# Generated Calibre verification files
+/__calibreDRC.rul__
+/__calibreLVS.rul__
+/*.calibre.db
+/*.drc.results
+/*.drc.summary
+/*.lvs.report
+/*.lvs.report.*
+/*.src.net
+/*.sp
+/svdb/
+
+# Cadence XStream exports
+/PIPO.LOG*
+/PIPO.SUM*
+/xStrmOut_layerMap.txt
+
+# Cadence CDL netlisting artifacts
+/.stimulusFile.auCdl
+/ihnl/
+/map/
+/netlist
+/si.env

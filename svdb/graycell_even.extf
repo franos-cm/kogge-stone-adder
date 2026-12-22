@@ -1,9 +1,0 @@
-# Automagically generated file: Please do not edit!
-lvs_ExtfVersion 3
-lvs_ExtRunTimes 1797813226 1797813226
-lvs_ExtOutFile RUNDIR /home/dicd26/dicd26012/kogge-stone-adder
-lvs_ExtOutFile RULES_FILE __calibreLVS.rul__
-lvs_ExtInfoExtSummary {0 0 0 0 0 0 0 0 0 0 0}
-lvs_ExtInfoDfmSummary {0}
-lvs_ExtOutFile LAYOUT_NETLIST graycell_even.sp
-lvs_ExtOutFile EXTRACTION_REPORT graycell_even.lvs.report.ext
