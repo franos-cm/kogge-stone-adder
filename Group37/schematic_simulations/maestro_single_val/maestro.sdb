@@ -68,22 +68,22 @@
 						<value>40f</value>
 					</var>
 					<var>A_init
-						<value>"0000", "0000", "AAAA", "5555"</value>
+						<value>"FFFF", "0000"</value>
 					</var>
 					<var>A_word
-						<value>"FFFF", "FFFF", "AAAA", "AAAA"</value>
+						<value>"FFFF", "FFFF"</value>
 					</var>
 					<var>B_init
-						<value>"0000", "FFFF", "5555", "AAAA"</value>
+						<value>"0000", "0000"</value>
 					</var>
 					<var>B_word
-						<value>"0000", "0000", "5555", "5555"</value>
+						<value>"0001", "0001"</value>
 					</var>
 					<var>Cin_init
-						<value>0, 0, 0, 0</value>
+						<value>0, 0</value>
 					</var>
 					<var>Cin_word
-						<value>1, 1, 1, 1</value>
+						<value>0, 0</value>
 					</var>
 				</vars>
 				<outputs></outputs>

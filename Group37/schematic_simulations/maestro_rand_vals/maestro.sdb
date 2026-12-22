@@ -57,7 +57,7 @@
 		</checksasserts>
 		<plottingoptions>
 			<plottingoption>waveformtemplate
-				<value>(None)</value>
+				<value>simple_waveforms</value>
 			</plottingoption>
 			<plottingoption>plottingmode
 				<value>Append</value>
@@ -90,15 +90,15 @@
 				<value>no</value>
 			</plottingoption>
 			<plottingoption>autoplotmode
-				<value>Append</value>
+				<value>Replace</value>
 			</plottingoption>
 		</plottingoptions>
 		<exploreroptions>
 			<exploreroption>waveformtemplate
-				<value>(None)</value>
+				<value>simple_waveforms</value>
 			</exploreroption>
 			<exploreroption>autoplotmode
-				<value>Append</value>
+				<value>Replace</value>
 			</exploreroption>
 			<exploreroption>plottype
 				<value>Auto</value>
