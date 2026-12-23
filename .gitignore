@@ -70,3 +70,9 @@ panic*
 # Calibre generated verification files
 /calibre/drc/
 /calibre/lvs/
+/calibre/pex/
+
+# Calibre session history
+.cgidrcdb
+.cgilvsdb
+.cgipexdb
