@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<setupdb version="6">maestro
+<setupdb version="7">maestro
 	<active>Active Setup
 		<corners>
 			<corner enabled="1">_default</corner>
@@ -15,10 +15,10 @@
 		<disabledtests></disabledtests>
 		<plottingoptions>
 			<plottingoption>waveformtemplate
-				<value>simple_waveforms</value>
+				<value>(None)</value>
 			</plottingoption>
 			<plottingoption>plottingmode
-				<value>Replace</value>
+				<value>Append</value>
 			</plottingoption>
 			<plottingoption>plottype
 				<value>None</value>
@@ -48,7 +48,7 @@
 				<value>no</value>
 			</plottingoption>
 			<plottingoption>autoplotmode
-				<value>Replace</value>
+				<value>Append</value>
 			</plottingoption>
 		</plottingoptions>
 		<tests>
@@ -149,6 +149,27 @@
 				</variablesets>
 			</test>
 		</tests>
+		<sharedvarinfo></sharedvarinfo>
+		<checksasserts netlist="0">
+			<test netlist="0" netlistscope="all">single_input</test>
+		</checksasserts>
+		<exploreroptions>
+			<exploreroption>waveformtemplate
+				<value>(None)</value>
+			</exploreroption>
+			<exploreroption>autoplotmode
+				<value>Append</value>
+			</exploreroption>
+		</exploreroptions>
+		<overwritehistory>0</overwritehistory>
+		<incrementalsimsetup>
+			<useincremental>0</useincremental>
+			<reusenetlist>0</reusenetlist>
+			<reusesaverunhist>0</reusesaverunhist>
+			<copyreferenceresults>1</copyreferenceresults>
+		</incrementalsimsetup>
+		<overwritehistoryname>ExplorerRun.0</overwritehistoryname>
 	</active>
-	<history>History</history>
+	<history>History
+	</history>
 </setupdb>

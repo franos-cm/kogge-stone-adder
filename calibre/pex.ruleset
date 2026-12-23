@@ -1,0 +1,32 @@
+//  Runset file generated on Wed Dec 23 21:12:17 2026
+//  by Calibre Interactive v2023.4_17.10    Mon Oct 2 13:59:27 PDT 2023
+//
+//      *** PLEASE DO NOT MODIFY THIS FILE ***
+//
+//
+
+xrc.rulesFile.value = "/opt/tools/technology/ncsu/FreePDK45/ncsu_basekit/techfile/calibre/calibrexRC.rul"
+xrc.runDir.value = "$PROJECT_ROOT/calibre/pex"
+xrc.layout.layoutFile.value = "kogge_stone16.calibre.db"
+cmn.layout.defFiles.value = [ "kogge_stone16.def" ]
+xrc.layout.topCellLibrary.value = "Group37"
+cmn.layout.topCellLibraryFDI.value = "Group37"
+xrc.layout.topCell.value = "kogge_stone16"
+xrc.layout.topCellView.value = "layout"
+cmn.layout.topCellViewFDI.value = "layout"
+xrc.source.sourceFile.value = "kogge_stone16.src.net"
+xrc.source.topCellLibrary.value = "Group37"
+xrc.source.topCellLibraryFDI.value = "Group37"
+xrc.source.topCell.value = "kogge_stone16"
+xrc.source.topCellFDI.value = "kogge_stone16"
+xrc.source.topCellView.value = "schematic_v2"
+xrc.source.topCellViewFDI.value = "schematic_v2"
+xrc.pexNetlist.netlistFile.value = "kogge_stone16.pex.netlist"
+xrc.pexNetlist.netlistFormat.value = "CALIBREVIEW"
+xrc.pexNetlist.netlistFileViewAfterRun.value = true
+xrc.reports.lvsReport.value = "kogge_stone16.lvs.report"
+xrc.reports.pexReport.value = "kogge_stone16.pex.report"
+
+xrc.blockExtraction.setADMSNetlistOutputFiles("{graycell_even graycell_even} {nor2 nor2} {blackcell_even blackcell_even} {graycell_odd graycell_odd} {nand2 nand2} {blackcell_odd blackcell_odd} {inv inv} {load_driver load_driver} {xnor2 xnor2} {preproc_neg preproc_neg} {kogge_stone16 kogge_stone16.pex.netlist} ")
+xrc.blockExtraction.setADMSNetlistOutputVerilogModules("{graycell_even graycell_even} {nor2 nor2} {blackcell_even blackcell_even} {graycell_odd graycell_odd} {nand2 nand2} {blackcell_odd blackcell_odd} {inv inv} {load_driver load_driver} {xnor2 xnor2} {preproc_neg preproc_neg} {kogge_stone16 kogge_stone16} ")
+

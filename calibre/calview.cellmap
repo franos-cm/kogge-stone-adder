@@ -1,0 +1,13 @@
+((p cap c)
+(analogLib cap symbol)
+(
+(PLUS)
+(MINUS)
+)
+)   ((p res r)
+(analogLib res symbol)
+(
+(PLUS)
+(MINUS)
+)
+)
